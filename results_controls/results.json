@@ -1,0 +1,32 @@
+[
+ {
+  "name": "uniform-Q3-gs128",
+  "avg_bits": 3.125,
+  "ppl": 225.409
+ },
+ {
+  "name": "uniform-Q3-gs32",
+  "avg_bits": 3.5,
+  "ppl": 57.418
+ },
+ {
+  "name": "uniform-Q3-gs16",
+  "avg_bits": 4.0,
+  "ppl": 30.023
+ },
+ {
+  "name": "uniform-Q4-gs128",
+  "avg_bits": 4.125,
+  "ppl": 18.173
+ },
+ {
+  "name": "uniform-Q4-gs64",
+  "avg_bits": 4.25,
+  "ppl": 15.971
+ },
+ {
+  "name": "uniform-Q4-gs32",
+  "avg_bits": 4.5,
+  "ppl": 15.282
+ }
+]

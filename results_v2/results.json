@@ -1,0 +1,56 @@
+[
+ {
+  "name": "fp16",
+  "avg_bits": 16.0,
+  "ppl": 13.07,
+  "plan": {
+   "F16": 168
+  }
+ },
+ {
+  "name": "uniform-Q3",
+  "avg_bits": 3.25,
+  "ppl": 124.427,
+  "plan": {
+   "Q3": 168
+  }
+ },
+ {
+  "name": "uniform-Q4",
+  "avg_bits": 4.25,
+  "ppl": 15.971,
+  "plan": {
+   "Q4": 168
+  }
+ },
+ {
+  "name": "mixed-loss@3.5",
+  "avg_bits": 3.5,
+  "ppl": 27.065,
+  "plan": {
+   "Q3": 90,
+   "Q4": 70,
+   "Q8": 8
+  }
+ },
+ {
+  "name": "mixed-loss@3.75",
+  "avg_bits": 3.75,
+  "ppl": 21.216,
+  "plan": {
+   "Q3": 59,
+   "Q4": 92,
+   "Q8": 17
+  }
+ },
+ {
+  "name": "mixed-loss@4.25",
+  "avg_bits": 4.25,
+  "ppl": 16.273,
+  "plan": {
+   "Q3": 27,
+   "Q4": 110,
+   "Q8": 31
+  }
+ }
+]

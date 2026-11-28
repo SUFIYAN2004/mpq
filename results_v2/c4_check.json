@@ -1,0 +1,26 @@
+[
+ {
+  "name": "fp16",
+  "ppl": 19.678
+ },
+ {
+  "name": "uniform-Q3-gs32 (3.5b)",
+  "ppl": 71.368
+ },
+ {
+  "name": "uniform-Q4-gs64 (4.25b)",
+  "ppl": 23.897
+ },
+ {
+  "name": "mixed-loss@3.5",
+  "ppl": 37.869
+ },
+ {
+  "name": "mixed-loss@3.75",
+  "ppl": 31.127
+ },
+ {
+  "name": "mixed-loss@4.25",
+  "ppl": 24.18
+ }
+]

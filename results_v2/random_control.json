@@ -1,0 +1,32 @@
+[
+ {
+  "name": "random@3.5-seed0",
+  "avg_bits": 3.5,
+  "ppl": 40.498
+ },
+ {
+  "name": "random@3.5-seed1",
+  "avg_bits": 3.5,
+  "ppl": 40.992
+ },
+ {
+  "name": "random@3.5-seed2",
+  "avg_bits": 3.5,
+  "ppl": 45.338
+ },
+ {
+  "name": "random@3.75-seed0",
+  "avg_bits": 3.75,
+  "ppl": 25.854
+ },
+ {
+  "name": "random@3.75-seed1",
+  "avg_bits": 3.75,
+  "ppl": 31.856
+ },
+ {
+  "name": "random@3.75-seed2",
+  "avg_bits": 3.75,
+  "ppl": 23.681
+ }
+]
