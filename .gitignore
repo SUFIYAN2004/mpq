@@ -1,0 +1,21 @@
+# Large quantized model binaries (>100MB GitHub limit)
+*.mpq
+
+# Temporary smoke-test outputs
+results_smoke/
+
+# Python bytecode & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Rust build artifacts (if you add src/ later)
+/target/
+
+# Jupyter / Colab checkpoints & OS files
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
